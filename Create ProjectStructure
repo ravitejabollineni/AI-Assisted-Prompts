@@ -1,0 +1,13 @@
+Implement the approved project structure for the selected assessment option.
+
+Use the agreed .NET target framework if specified; otherwise, choose a suitable installed SDK and document the choice.
+
+Requirements:
+- Create the smallest appropriate solution and project structure.
+- Keep console interaction separate from the core algorithm.
+- Create a unit test project using a compatible test framework.
+- Do not implement the full business algorithm yet.
+- Avoid adding packages that are not needed.
+- Ensure the solution builds successfully.
+
+After creating the skeleton, list the files created, explain each file's responsibility, and report the actual build result.
