@@ -2,10 +2,8 @@
 
 Reusable prompts for GitHub Copilot or Claude when starting a new .NET application from an empty repository.
 
-This guide is designed for time-limited coding assessments like the CCIS Developer Test 2026. The supplied assessment presents two alternatives:
+This guide is designed for time-limited coding assessments like the Attached document or requriements supplied. The supplied assessment presents two alternatives:
 
-- **Option A:** Calculate UK currency change and display the denomination breakdown, largest first.
-- **Option B:** Add a number of days to a date in `dd/mm/yyyy` format without built-in .NET date functions or third-party date/time libraries.
 
 The assessment recommends no more than two hours, permits AI use, and asks for build/run instructions and a GitHub link.
 
@@ -64,9 +62,7 @@ Do not implement the application immediately. Wait for the assessment specificat
 Provide the assessment document or paste its contents, then select the option.
 
 ```text
-Analyze the supplied coding assessment specification.
-
-Selected option: [Option A — Currency Change / Option B — Date Arithmetic]
+Analyze the supplied coding assessment specification
 
 Do not create or modify files yet.
 
