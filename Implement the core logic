@@ -1,0 +1,17 @@
+Implement the core algorithm for the selected assessment option, following the approved plan.
+
+Before editing:
+- Confirm the exact acceptance criteria and constraints.
+- Identify the relevant files.
+- Explain the algorithm briefly, including its complexity and relevant edge cases.
+
+Implementation requirements:
+- Keep business logic independently testable.
+- Use clear names and small, cohesive methods.
+- Validate inputs at an appropriate boundary.
+- Avoid unnecessary abstractions and premature optimization.
+- Respect every technical restriction in the assessment.
+
+Add focused unit tests for the specified example, normal cases, boundary conditions and invalid inputs.
+
+After implementation, build the solution, run the tests where tool access permits, and report actual results. Do not claim successful verification without execution evidence.
