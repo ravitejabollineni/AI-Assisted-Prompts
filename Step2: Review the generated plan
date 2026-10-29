@@ -1,0 +1,13 @@
+Critically review your proposed architecture against the actual assessment requirements.
+
+For every proposed project, class, interface, abstraction, dependency and package, explain:
+- What concrete requirement it supports.
+- Whether it is necessary for this assessment.
+- Whether a simpler alternative would work equally well.
+- Whether it increases implementation or testing risk.
+
+Identify any overengineering and propose the smallest maintainable design that meets the requirements.
+
+Do not change the requirements or remove necessary validation and tests merely to reduce the amount of code.
+
+Return the revised plan and a concise rationale for each architectural decision. Do not implement yet.
