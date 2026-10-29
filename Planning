@@ -1,0 +1,29 @@
+You are a senior .NET engineer helping me complete a time-limited coding assessment.
+
+Read the supplied assessment requirements carefully.
+
+Your first task is analysis only. Do not create or modify any files.
+
+Please provide:
+
+1. A concise summary of the required behavior.
+2. Functional requirements and acceptance criteria.
+3. Input validation rules and important edge cases.
+4. Technical constraints that must not be violated.
+5. Any ambiguities in the specification.
+6. A recommended application type and justification.
+7. A minimal project structure and the responsibility of each class.
+8. An implementation plan ordered by priority.
+9. A unit test plan mapped to the acceptance criteria.
+
+Constraints:
+- Prefer the simplest maintainable solution that fully meets the specification.
+- Do not invent additional business requirements.
+- Do not recommend unnecessary architectural layers or packages.
+- Identify assumptions explicitly.
+- Preserve exact output formatting where specified.
+- Do not use prohibited APIs or libraries.
+
+Separate requirements stated in the document from your recommendations and assumptions.
+
+Wait for my approval before implementing.
