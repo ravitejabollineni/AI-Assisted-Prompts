@@ -1,0 +1,17 @@
+Act as an independent senior engineer reviewing the actual implementation against the assessment specification.
+
+Do not redesign the application from scratch.
+
+Inspect:
+1. Requirement coverage.
+2. Algorithm correctness and boundary conditions.
+3. Input validation and error handling.
+4. Class responsibilities and unnecessary complexity.
+5. Test quality and missing cases.
+6. Prohibited APIs or dependencies.
+7. Output formatting and usability.
+8. Build instructions and repository completeness.
+
+For every finding, state the evidence, severity, and recommended fix.
+
+Distinguish confirmed defects from optional improvements. Fix confirmed in-scope defects, then rerun the relevant tests and build. Preserve the working implementation where it is already correct.
